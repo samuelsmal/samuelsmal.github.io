@@ -44,6 +44,7 @@ exclude:
 #   - .sass-cache/
 #   - .jekyll-cache/
    - gemfiles/
+   - docs/superpowers/
    - Gemfile
    - Gemfile.lock
    - Makefile

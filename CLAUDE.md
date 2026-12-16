@@ -20,7 +20,7 @@ This is a Jekyll static site using the Minima theme with a custom directory stru
 ### Content Organization
 - `collections/_posts/` - Published blog posts (markdown files with YYYY-MM-DD-title.md format)
 - `collections/_drafts/` - Draft posts (not published, viewable only with `make serveDrafts`)
-- `collections/_collections/` - Special collection pages (principles, product ideas, etc.)
+- `collections/_collections/` - Special collection pages (principles, food for thought)
 - Main pages: `index.md`, `about.md`, `cv.md`, `now.md`, `values.md`, `collections.md`
 
 ### Layout System
@@ -36,6 +36,11 @@ This is a Jekyll static site using the Minima theme with a custom directory stru
 
 ### Content Guidelines
 - Posts use front matter with `layout: post`, `title`, `date`, and optional `tags`
+  and `field`. `field` (singular — not `fields`) groups posts under a heading in
+  "Posts by field" on `/collections/` (`collections.md`).
+- Product ideas are ordinary posts, however short (two lines is fine): tag
+  `product ideas`, `field: Product ideas`, no `description`. There is no separate
+  product-ideas page any more.
 - Tags: keep the vocabulary tight — reuse an existing tag rather than coining a
   near-synonym (`software engineering`, not `engineering`; `tooling`, not `tool`).
   `/tags` (`tags.md`) splits them into threads (2+ posts) and single labels, and

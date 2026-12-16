@@ -3,3 +3,6 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+
+# superpowers specs and plans (local only)
+docs/superpowers/

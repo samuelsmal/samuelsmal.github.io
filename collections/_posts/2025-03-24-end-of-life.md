@@ -6,7 +6,7 @@ tags:
   - product ideas
 description: |
     A plea for somebody to finally build a proper cross-stack version and end-of-life management tool, before I lose another weekend to release notes.
-fields: Product ideas
+field: Product ideas
 ---
 
 After managing a rather large code base and system for two and a half years, I've come to the
